@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analisis Wajah & Rekomendasi Kacamata</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Scan Wajah & Rekomendasi Kacamata 🤓</h1>
+    </header>
+
+    <main class="container">
+        <div class="video-section">
+            <h2>Area Scan Wajah</h2>
+            <video id="webcamVideo" autoplay muted></video>
+            
+            <button id="startButton">Mulai Scan Wajah</button>
+            <button id="analyzeButton" disabled>Analisis & Rekomendasi</button>
+        </div>
+
+        <div class="result-section">
+            <h2>Hasil Analisis</h2>
+            <div id="results">
+                <p>Tekan "Mulai Scan Wajah" untuk mengaktifkan kamera, lalu tekan "Analisis & Rekomendasi" untuk melihat hasilnya.</p>
+                
+                <div class="analysis-box">
+                    <h3>Bentuk Wajah Dideteksi:</h3>
+                    <p id="faceShapeResult">--</p>
+                </div>
+                
+                <div class="analysis-box recommendation">
+                    <h3>Rekomendasi Frame Kacamata:</h3>
+                    <p id="frameRecResult">--</p>
+                    <img id="frameImage" src="placeholder.png" alt="Gambar Rekomendasi Frame" style="width: 100%; max-width: 250px; height: auto; display: block; margin: 15px auto;">
+                    <p class="tip">Tips: Secara umum, pilih frame yang berlawanan dengan bentuk wajah Anda.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>Aplikasi ini hanya simulasi. Diperlukan integrasi AI/ML untuk deteksi wajah nyata.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
